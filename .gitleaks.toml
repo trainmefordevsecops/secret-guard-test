@@ -1,0 +1,10 @@
+title = "Repo Secret Rules"
+
+[extend]
+useDefault = true
+
+[[rules]]
+id = "internal-api-token"
+description = "Internal Service Token"
+regex = '''acme_live_[a-zA-Z0-9]{24}'''
+tags = ["key", "internal"]
